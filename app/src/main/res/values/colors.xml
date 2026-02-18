@@ -1,0 +1,6 @@
+<resources>
+    <color name="priority_low">#2E7D32</color>
+    <color name="priority_medium">#EF6C00</color>
+    <color name="priority_high">#C62828</color>
+</resources>
+

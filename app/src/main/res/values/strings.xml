@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Smart Task &amp; Monthly Planner</string>
+
+    <string name="nav_today">Today</string>
+    <string name="nav_month">Month</string>
+    <string name="nav_analysis">Analysis</string>
+
+    <string name="add_task">Add task</string>
+    <string name="add_event">Add event</string>
+    <string name="export_pdf">Export PDF</string>
+</resources>
+

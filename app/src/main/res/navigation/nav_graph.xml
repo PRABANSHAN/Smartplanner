@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/todayFragment">
+
+    <fragment
+        android:id="@+id/todayFragment"
+        android:name="com.harmony.smarttaskplanner.ui.today.TodayFragment"
+        android:label="@string/nav_today" />
+
+    <fragment
+        android:id="@+id/monthFragment"
+        android:name="com.harmony.smarttaskplanner.ui.month.MonthFragment"
+        android:label="@string/nav_month" />
+
+    <fragment
+        android:id="@+id/analysisFragment"
+        android:name="com.harmony.smarttaskplanner.ui.analysis.AnalysisFragment"
+        android:label="@string/nav_analysis" />
+
+</navigation>
+
